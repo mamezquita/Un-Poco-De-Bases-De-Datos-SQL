@@ -1,0 +1,24 @@
+DOCENTE,CARGO,CONTACTO,SALARIO_ACTUAL
+Lex De Haan,Associate Faculty,LDEHAAN,15000
+Alexander Hunold,Associate Faculty,AHUNOLD,9000
+Daniel Faviet,Head of the Department,DFAVIET,39000
+Nancy Greenberg,Head of the Department,NGREENBE,21200
+Valli Pataballa,Principal Faculty,VPATABAL,28000
+Diana Lorentz,Principal Faculty,DLORENTZ,18000
+David Austin,Senior Faculty,DAUSTIN,4800
+Bruce Ernst,Senior Faculty,BERNST,6000
+Steven King,Staff Faculty,SKING,4000
+Neena Kochhar,Staff Faculty,NKOCHHAR,6000
+,,,
+,,,
+DOCENTE,CARGO,SALARIO_ACTUAL,
+Lex De Haan,Associate Faculty,15000,
+Alexander Hunold,Associate Faculty,9000,
+Daniel Faviet,Head of the Department,39000,
+Nancy Greenberg,Head of the Department,21200,
+Valli Pataballa,Principal Faculty,28000,
+Diana Lorentz,Principal Faculty,18000,
+David Austin,Senior Faculty,4800,
+Bruce Ernst,Senior Faculty,6000,
+Steven King,Staff Faculty,4000,
+Neena Kochhar,Staff Faculty,6000,
